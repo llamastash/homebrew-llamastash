@@ -1,6 +1,6 @@
 # homebrew-llamastash
 
-Homebrew tap for [llamastash](https://github.com/llamastash/llamastash) — Zero-overhead, terminal-native local-LLM orchestrator. Run any engine, any model via the same proxy.
+Backup Homebrew tap for [llamastash](https://github.com/llamastash/llamastash) — Zero-overhead, terminal-native local-LLM orchestrator. Run any engine, any model via the same proxy.
 
 ![Logo](https://raw.githubusercontent.com/llamastash/llamastash/main/assets/logo-h.jpg)
 
@@ -10,11 +10,17 @@ A fast TUI **and** CLI with init wizard for running local LLMs. One Rust binary 
 
 ## Install
 
+The main formula is in homebrew-core. Use it first:
+
+```sh
+brew install llamastash
+```
+
+This tap is a backup. Use it if the homebrew-core formula is behind the latest release, or on an Intel Mac, where homebrew-core has no bottle and builds from source. The tap installs the prebuilt release binary. Use the full name, because a bare `brew install llamastash` installs the homebrew-core formula:
+
 ```sh
 brew install llamastash/llamastash/llamastash
 ```
-
-The shorthand `brew tap llamastash/llamastash && brew install llamastash` works equivalently.
 
 ## Build from source (pre-release)
 
