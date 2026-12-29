@@ -8,7 +8,7 @@
 class Llamastash < Formula
   desc "Zero-overhead, terminal-native local-LLM orchestrator"
   homepage "https://github.com/llamastash/llamastash"
-  version "0.12.1"
+  version "0.12.2"
   license "MIT"
 
   head do
@@ -19,22 +19,22 @@ class Llamastash < Formula
   on_macos do
     on_arm do
       url "https://github.com/llamastash/llamastash/releases/download/v#{version}/llamastash-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "7d81baf0c0b28ac27f9064f3b11dd99b019a7da0403862f4bbc75531e2387e57"
+      sha256 "955483578688c9de3da8b76c59d1ce0deeddcb204c5e9d34d0ce7a777dca8799"
     end
     on_intel do
       url "https://github.com/llamastash/llamastash/releases/download/v#{version}/llamastash-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "02ab29992b1cb3ea636531be5300cae796098cfbd554904ffee311165a94d240"
+      sha256 "01c0b798464c2bd45a6205be659477fdd5a09738e318ef760aab34c7e74c11c0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/llamastash/llamastash/releases/download/v#{version}/llamastash-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9891c05f22761aaca6d9bc0d78a8c9d566941c26dd87c8fbac0a2142f7684e30"
+      sha256 "6e0c4aae33650a559eb7fd213d21ed4c04bec7f7cebf1d29856336edf7b8cf56"
     end
     on_intel do
       url "https://github.com/llamastash/llamastash/releases/download/v#{version}/llamastash-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "a3bb2c9409f4696a372ddc2a7a60aae49e059019f1716ce5c652f91e9cad09cc"
+      sha256 "c6df82cd25e853901b8018c1ee82f64f1d3b6d0a87b0d4faf4876d8ea27040a3"
     end
   end
 
